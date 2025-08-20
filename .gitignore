@@ -1,5 +1,6 @@
 .env
 __pycache__/
+email_env/
 *.pyc
 *.pyo
 *.pyd
